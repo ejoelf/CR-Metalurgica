@@ -1,7 +1,6 @@
 import { ArrowRight, Check, Hammer, Ruler, ShieldCheck, Sparkles, Wrench } from 'lucide-react';
-import { businessInfo, processSteps, services } from '../data/siteData.js';
+import { processSteps, services } from '../data/siteData.js';
 import { projectImages } from '../data/projectImages.js';
-import { buildWhatsAppUrl, quoteMessage } from '../utils/whatsapp.js';
 
 const stats = [
   ['01', 'Medición en obra'],
@@ -29,9 +28,6 @@ export default function FoundryHome() {
           </div>
           <div className="foundry-hero-right">
             <p>Portones, estructuras, pintura, durlock y electricidad para viviendas, comercios y obras en Las Higueras y Río Cuarto.</p>
-            <a className="foundry-btn primary" href={buildWhatsAppUrl(businessInfo.whatsapp, quoteMessage())} target="_blank" rel="noreferrer">
-              Pedir presupuesto
-            </a>
           </div>
         </div>
       </section>

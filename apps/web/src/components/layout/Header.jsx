@@ -9,7 +9,6 @@ const navItems = [
   { label: 'Servicios', to: '/servicios' },
   { label: 'Trabajos', to: '/trabajos' },
   { label: 'Nosotros', to: '/nosotros' },
-  { label: 'Presupuestos', to: '/presupuestos' },
   { label: 'Contacto', to: '/contacto' },
 ];
 

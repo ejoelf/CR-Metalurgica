@@ -49,7 +49,7 @@ export default function Footer() {
 
       <div className="footer-bottom container editorial-footer-bottom">
         <span>© {new Date().getFullYear()} {brandName}</span>
-        <span>Desarrollado por <a href="https://nexo-digital.tech" target="_blank" rel="noreferrer">NexoDigital</a></span>
+        <span>Desarrollado por <a href="https://nexodigital-ix6r.onrender.com" target="_blank" rel="noreferrer">NexoDigital</a></span>
       </div>
     </footer>
   );

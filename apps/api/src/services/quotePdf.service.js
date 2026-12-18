@@ -4,6 +4,7 @@ import PDFDocument from 'pdfkit';
 import { prisma } from '../config/prisma.js';
 import { env } from '../config/env.js';
 import { cfBrandName, cfBrandSlogan } from '../../../../packages/branding/cfLogo.js';
+import { cfLogoPdfBuffer } from '../../../../packages/branding/cfLogoPdf.js';
 
 const PAGE = { left: 50, right: 545, width: 495, bottom: 740 };
 const COLORS = { ink: '#222220', muted: '#6f6a60', line: '#ded6c7', accent: '#c97835', soft: '#f4eadc' };
@@ -27,14 +28,7 @@ function drawFooter(doc) {
 }
 
 function drawFallbackLogo(doc, x, y) {
-  doc.save();
-  doc.roundedRect(x, y, 76, 54, 8).fill('#f7f3ea');
-  doc.fillColor(COLORS.ink);
-  doc.polygon([x + 9, y + 21], [x + 38, y + 6], [x + 69, y + 21], [x + 69, y + 28], [x + 38, y + 13], [x + 9, y + 28]).fill();
-  doc.rect(x + 18, y + 31, 15, 16).fill();
-  doc.rect(x + 42, y + 26, 16, 21).fill();
-  doc.font('Helvetica-Bold').fontSize(14).fillColor('#f7f3ea').text('CF', x + 45, y + 35, { width: 25, align: 'center' });
-  doc.restore();
+  try { doc.image(cfLogoPdfBuffer, x, y, { fit: [84, 58] }); } catch { /* sin logo */ }
 }
 
 function drawLogo(doc, settings, x, y) {
