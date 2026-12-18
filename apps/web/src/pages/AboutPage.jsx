@@ -3,6 +3,7 @@ import BenefitsSection from '../components/sections/BenefitsSection.jsx';
 import ContactSection from '../components/sections/ContactSection.jsx';
 import { businessInfo } from '../data/siteData.js';
 import { updateSeo } from '../utils/seo.js';
+import { projectImages } from '../data/projectImages.js';
 
 export default function AboutPage() {
   useEffect(() => {
@@ -11,7 +12,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <section className="page-hero compact-hero">
+      <section className="page-hero compact-hero has-photo" style={{ '--hero-photo': `url(${projectImages.portonDoble})` }}>
         <div className="container">
           <span className="eyebrow">Nosotros</span>
           <h1>Oficio, compromiso y soluciones integrales para cada obra</h1>
@@ -36,6 +37,11 @@ export default function AboutPage() {
               Priorizamos una atencion cercana, presupuestos claros y trabajos realizados con compromiso, cuidando cada etapa para
               entregar soluciones duraderas y adaptadas a la necesidad real de cada cliente.
             </p>
+          </div>
+          <div className="about-photos">
+            <img src={projectImages.cocheraGaleria} alt="Cochera con estructura metálica" />
+            <img src={projectImages.portonEstandar} alt="Portón metálico instalado" />
+            <img src={projectImages.tallerVertical} alt="Soldador trabajando" />
           </div>
         </div>
       </section>

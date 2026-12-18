@@ -5,6 +5,7 @@ import SectionHeader from '../components/common/SectionHeader.jsx';
 import { businessInfo } from '../data/siteData.js';
 import { buildWhatsAppUrl, quoteMessage } from '../utils/whatsapp.js';
 import { updateSeo } from '../utils/seo.js';
+import { projectImages } from '../data/projectImages.js';
 
 const quoteSteps = [
   { icon: MessageCircle, title: '1. Consulta', text: 'Contanos que necesitas, medidas aproximadas, zona y detalles importantes.' },
@@ -20,7 +21,7 @@ export default function QuotesPage() {
 
   return (
     <>
-      <section className="page-hero compact-hero">
+      <section className="page-hero compact-hero has-photo" style={{ '--hero-photo': `url(${projectImages.taller})` }}>
         <div className="container">
           <span className="eyebrow">Presupuestos</span>
           <h1>Solicita tu presupuesto de forma clara y ordenada</h1>

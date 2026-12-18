@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom';
 import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
-import { applyLogoFallback, cfBrandSlogan } from '../../../../../packages/branding/cfLogo.js';
+import { applyLogoFallback } from '../../../../../packages/branding/cfLogo.js';
 import WhatsAppIcon from '../common/WhatsAppIcon.jsx';
 import { businessInfo, services } from '../../data/siteData.js';
 import { buildWhatsAppUrl, quoteMessage } from '../../utils/whatsapp.js';
@@ -16,7 +17,6 @@ export default function Footer() {
           <span className="footer-logo-mark"><img src={branding.logoUrl} alt="CF Metal-Pintura" onError={applyLogoFallback} /></span>
           <div>
             <strong>{brandName}</strong>
-            <p>{cfBrandSlogan}</p>
           </div>
         </div>
         <a className="editorial-footer-cta" href={buildWhatsAppUrl(businessInfo.whatsapp, quoteMessage())} target="_blank" rel="noreferrer">
@@ -27,14 +27,14 @@ export default function Footer() {
       <div className="container footer-grid editorial-footer-grid">
         <div>
           <h3>Servicios</h3>
-          <ul>{services.map((service) => <li key={service.slug}>{service.title}</li>)}</ul>
+          <ul className="footer-links">{services.map((service) => <li key={service.slug}><Link to={`/servicios#${service.slug}`}>{service.title}</Link></li>)}</ul>
         </div>
 
         <div>
           <h3>Contacto</h3>
-          <p><Phone size={16} /> {businessInfo.phone}</p>
-          <p><Mail size={16} /> {businessInfo.email}</p>
-          <p><MapPin size={16} /> {businessInfo.location}</p>
+          <p><a className="footer-contact-link" href={`tel:+${businessInfo.whatsapp}`}><Phone size={16} /> {businessInfo.phone}</a></p>
+          <p><a className="footer-contact-link" href={`mailto:${businessInfo.email}`}><Mail size={16} /> {businessInfo.email}</a></p>
+          <p><a className="footer-contact-link" href={businessInfo.mapsUrl} target="_blank" rel="noreferrer"><MapPin size={16} /> {businessInfo.location}</a></p>
         </div>
 
         <div>

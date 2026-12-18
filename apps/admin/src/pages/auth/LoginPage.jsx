@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { Navigate } from 'react-router-dom';
-import { cfBrandSlogan } from '../../../../../packages/branding/cfLogo.js';
 import { useAuth } from '../../context/AuthContext.jsx';
 import { useBranding } from '../../hooks/useBranding.js';
 
@@ -47,7 +46,6 @@ export default function LoginPage() {
           <span className="login-logo-mark"><img src={branding.logoUrl} alt="Logo" /></span>
           <div>
             <strong>{brandName}</strong>
-            <small>{cfBrandSlogan}</small>
           </div>
         </div>
 

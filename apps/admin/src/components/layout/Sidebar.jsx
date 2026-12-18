@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom';
 import { Bell, CalendarDays, FileClock, GalleryHorizontal, Inbox, LayoutDashboard, LogOut, Menu, Receipt, Settings, Users, WalletCards, Wrench, X } from 'lucide-react';
-import { applyLogoFallback, cfBrandSlogan } from '../../../../../packages/branding/cfLogo.js';
+import { applyLogoFallback } from '../../../../../packages/branding/cfLogo.js';
 import { useAuth } from '../../context/AuthContext.jsx';
 import { useSidebarCounts } from '../../hooks/useSidebarCounts.js';
 import { useBranding } from '../../hooks/useBranding.js';
@@ -54,7 +54,6 @@ export default function Sidebar({ collapsed = false, mobileOpen = false, onToggl
           <span className="sidebar-logo-mark"><img src={branding.logoUrl} alt="CF Metal-Pintura" onError={applyLogoFallback} /></span>
           <div className="sidebar-label">
             <strong>{brandName}</strong>
-            <small>{cfBrandSlogan}</small>
           </div>
         </div>
         <button className="sidebar-toggle" type="button" onClick={onToggle} aria-label={mobileOpen ? 'Cerrar menú lateral' : 'Alternar menú lateral'}>

@@ -3,6 +3,9 @@ import portonEstandar from '../../../../src/assets/projects/PortonEstandar.jpeg'
 import cocheraGaleria from '../../../../src/assets/projects/CocheraGaleria.jpeg';
 import carteleria from '../../../../src/assets/projects/Carteleria.jpeg';
 
+import taller from '../../../../src/assets/image/fondo.jpeg';
+import tallerVertical from '../../../../src/assets/image/fondocel.jpg';
+
 const API_URL = import.meta.env.VITE_PUBLIC_API_URL || 'http://localhost:4000/api';
 const API_ORIGIN = API_URL.replace(/\/api\/?$/, '');
 
@@ -11,6 +14,8 @@ export const projectImages = {
   portonEstandar,
   cocheraGaleria,
   carteleria,
+  taller,
+  tallerVertical,
 };
 
 export function resolveProjectImage(imageUrl) {

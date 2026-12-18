@@ -3,6 +3,7 @@ import SectionHeader from '../components/common/SectionHeader.jsx';
 import ContactSection from '../components/sections/ContactSection.jsx';
 import { services } from '../data/siteData.js';
 import { updateSeo } from '../utils/seo.js';
+import { projectImages } from '../data/projectImages.js';
 
 export default function ServicesPage() {
   useEffect(() => {
@@ -11,7 +12,7 @@ export default function ServicesPage() {
 
   return (
     <>
-      <section className="page-hero compact-hero">
+      <section className="page-hero compact-hero has-photo" style={{ '--hero-photo': `url(${projectImages.taller})` }}>
         <div className="container">
           <span className="eyebrow">Servicios</span>
           <h1>Soluciones completas para obra, hogar y comercio</h1>
@@ -26,7 +27,7 @@ export default function ServicesPage() {
             {services.map((service) => {
               const Icon = service.icon;
               return (
-                <article className="service-card" key={service.slug}>
+                <article className="service-card" id={service.slug} key={service.slug}>
                   <div className="service-icon"><Icon size={30} /></div>
                   <h2>{service.title}</h2>
                   <p>{service.description}</p>

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { LogIn, Menu, X } from 'lucide-react';
-import { applyLogoFallback, cfBrandSlogan } from '../../../../../packages/branding/cfLogo.js';
+import { applyLogoFallback } from '../../../../../packages/branding/cfLogo.js';
 import { usePublicBranding } from '../../hooks/usePublicBranding.js';
 
 const navItems = [
@@ -29,7 +29,6 @@ export default function Header() {
           </span>
           <span>
             <strong>{brandName}</strong>
-            <small>{cfBrandSlogan}</small>
           </span>
         </Link>
 

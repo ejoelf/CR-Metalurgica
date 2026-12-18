@@ -15,6 +15,7 @@ import './styles/hero-refinements.css';
 import './styles/about-contact-refinements.css';
 import './styles/whatsapp-float-refinements.css';
 import './styles/inner-pages-life.css';
+import './styles/photos.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

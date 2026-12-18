@@ -3,6 +3,7 @@ import SectionHeader from '../components/common/SectionHeader.jsx';
 import ContactSection from '../components/sections/ContactSection.jsx';
 import { usePublicGallery } from '../hooks/usePublicGallery.js';
 import { updateSeo } from '../utils/seo.js';
+import { projectImages } from '../data/projectImages.js';
 
 export default function GalleryPage() {
   const { items, loading } = usePublicGallery();
@@ -17,7 +18,7 @@ export default function GalleryPage() {
 
   return (
     <>
-      <section className="page-hero compact-hero">
+      <section className="page-hero compact-hero has-photo" style={{ '--hero-photo': `url(${projectImages.cocheraGaleria})` }}>
         <div className="container">
           <span className="eyebrow">Galería</span>
           <h1>Una vidriera visual para los trabajos de CF Metal Pintura</h1>

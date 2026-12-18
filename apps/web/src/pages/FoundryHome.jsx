@@ -47,7 +47,11 @@ export default function FoundryHome() {
             <h2>Un taller flexible para resolver trabajos completos.</h2>
             <p>No vendemos paquetes genéricos. Miramos el lugar, entendemos el uso y armamos una solución posible.</p>
           </div>
-          <div className="foundry-service-grid">
+          <div className="foundry-service-side">
+            <figure className="foundry-banner">
+              <img src={projectImages.taller} alt="Soldadura en el taller" />
+            </figure>
+            <div className="foundry-service-grid">
             {services.map((service) => {
               const Icon = service.icon;
               return (
@@ -58,6 +62,7 @@ export default function FoundryHome() {
                 </article>
               );
             })}
+            </div>
           </div>
         </div>
       </section>
@@ -70,6 +75,9 @@ export default function FoundryHome() {
           <div className="foundry-feature-copy">
             <span className="foundry-kicker"><Ruler size={17} /> A medida</span>
             <h2>La diferencia está en medir bien antes de fabricar.</h2>
+            <figure className="foundry-feature-secondary">
+              <img src={projectImages.portonEstandar} alt="Portón metálico instalado" />
+            </figure>
             <ul>
               <li><Check size={18} /> Relevamiento y conversación clara.</li>
               <li><Check size={18} /> Presupuesto con materiales y mano de obra.</li>
@@ -105,6 +113,9 @@ export default function FoundryHome() {
           <div className="foundry-title-block">
             <span className="foundry-kicker"><Sparkles size={17} /> Proceso</span>
             <h2>Simple para el cliente, ordenado para el taller.</h2>
+            <figure className="foundry-process-photo">
+              <img src={projectImages.tallerVertical} alt="Soldador trabajando" />
+            </figure>
           </div>
           <div className="foundry-steps">
             {processSteps.map((step, index) => (

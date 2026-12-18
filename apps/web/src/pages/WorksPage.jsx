@@ -4,6 +4,7 @@ import ProcessSection from '../components/sections/ProcessSection.jsx';
 import ContactSection from '../components/sections/ContactSection.jsx';
 import { usePublicGallery } from '../hooks/usePublicGallery.js';
 import { updateSeo } from '../utils/seo.js';
+import { projectImages } from '../data/projectImages.js';
 
 export default function WorksPage() {
   const { items, loading } = usePublicGallery();
@@ -14,7 +15,7 @@ export default function WorksPage() {
 
   return (
     <>
-      <section className="page-hero compact-hero">
+      <section className="page-hero compact-hero has-photo" style={{ '--hero-photo': `url(${projectImages.portonEstandar})` }}>
         <div className="container">
           <span className="eyebrow">Trabajos realizados</span>
           <h1>Proyectos reales, soluciones a medida y terminaciones profesionales</h1>
